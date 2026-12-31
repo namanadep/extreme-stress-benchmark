@@ -61,7 +61,7 @@ extreme-stress-benchmark/
 
 ```bash
 # Clone the repository
-git clone https://github.com/venugopal-adep/extreme-stress-benchmark.git
+git clone https://github.com/namanadep/extreme-stress-benchmark.git
 cd extreme-stress-benchmark
 
 # Install dependencies
